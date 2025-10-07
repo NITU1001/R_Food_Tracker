@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Tracker Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-title-header">
+        <h1>Food Tracker</h1>
+        <div class="theme-toggle">
+            <label class="switch">
+                <input type="checkbox" id="themeSwitch">
+                <span class="slider"></span>
+            </label>
+            <span id="themeLabel">Light</span>
+        </div>
+    </header>
+    <div class="main-flex-layout">
+        <main class="main-content">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label for="date-select">Purchase Date</label>
+                    <select class="select-filter" name="date" id="date-select">
+                        <option value="all">All</option>
+                        <!-- JS will populate options here -->
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="category-select">Category</label>
+                    <select class="select-filter" name="category" id="category-select">
+                        <option value="all">All</option>
+                        <!-- JS will populate options here -->
+                    </select>
+                </div>
+            </div>
+            <div class="item-list-header">
+                <h2>Brought Items</h2>
+            </div>
+            <div class="item-list">
+                <!-- Items will be rendered here -->
+            </div>
+        </main>
+        <aside class="sidebar">
+            <h2>Summary</h2>
+            <div class="chart-container">
+                <canvas id="categoryPieChart"></canvas>
+            </div>
+        </aside>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script id="csvTemplate" data-csv="data.csv" data-separator="," src="js/csv-to-website.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+﻿Category,Item_Name,Purchase_Date,Expairy_Date,Quantity,Restock_Reminder
+Dairy,Milk,27-02-2025,04-03-2025,1,04-03-2025
+Dairy,Curd,27-02-2025,09-03-2025,1,08-03-2025
+Dairy,Cheese,25-02-2025,30-03-2025,8,01-04-2025
+Dairy,Butter,25-02-2025,09-03-2025,1,08-03-2025
+Dairy,Ghee,20-02-2025,20-05-2025,1,19-05-2025
+Dairy,Yogurt,27-02-2025,10-03-2025,5,09-03-2025
+Dairy,Tofu,24-02-2025,06-03-2025,1,05-Mar
+Grains and Cereals,Rice,27-02-2025,15-03-2025,1,14-03-2025
+Grains and Cereals,Flour,27-02-2025,15-03-2025,1,14-03-2025
+Grains and Cereals,Bread,25-02-2025,30-03-2025,1,29-03-2025
+Grains and Cereals,Oats,25-02-2025,09-03-2025,1,08-03-2025
+Grains and Cereals,Tortila,20-02-2025,20-05-2025,5,19-05-2025
+Grains and Cereals,Pasta,27-02-2025,10-03-2025,1,09-03-2025
+Fruits,Orange,24-02-2025,06-03-2025,5,05-03-2025
+Fruits,Grapes,27-02-2025,04-03-2025,1,03-03-2025
+Fruits,Avocado,27-02-2025,09-03-2025,2,08-03-2025
+Fruits,Strawberries,25-02-2025,30-03-2025,1,29-03-2025
+Fruits,Dragon Fruit,25-02-2025,09-03-2025,1,08-03-2025
+Fruits,Mango,20-02-2025,20-03-2025,2,19-03-2025
+Fruits,Pineapple,27-02-2025,10-03-2025,1,09-03-2025
+Fruits,Watermelon,24-02-2025,06-03-2025,1,05-03-2025
+Fruits,Bannana,27-02-2025,15-03-2025,3,03-03-2025
+Fruits,Apple,27-02-2025,15-03-2025,5,08-03-2025
+Vegetable,Potato,25-02-2025,30-03-2025,4,29-03-2025
+Vegetable,Tomato,25-02-2025,09-03-2025,4,08-03-2025
+Vegetable,Onion,20-02-2025,20-05-2025,4,19-03-2025
+Vegetable,Garlic,27-02-2025,10-03-2025,3,09-03-2025
+Vegetable,Cabbage,24-02-2025,06-03-2025,1,05-03-2025
+Protein,egggs,27-02-2025,04-03-2025,10,03-03-2025
+Protein,Chicken,27-02-2025,09-03-2025,1,08-03-2025
+Protein,Tofu,25-02-2025,30-03-2025,1,29-03-2025
+Protein,Fish,25-02-2025,09-03-2025,1,08-03-2025
+Protein,Lentils,20-02-2025,20-05-2025,1,19-03-2025
+Protein,Beans,27-02-2025,10-03-2025,1,09-03-2025
+Protein,Nuts,24-02-2025,06-03-2025,1,05-03-2025
+Snack and Beverage,Chips,27-02-2025,15-03-2025,5,03-03-2025
+Snack and Beverage,popcorn,27-02-2025,15-03-2025,3,08-03-2025
+Snack and Beverage,Soda,25-02-2025,30-03-2025,2,29-03-2025
+Snack and Beverage,Juice,25-02-2025,09-03-2025,2,08-03-2025
+Snack and Beverage,Coffee,20-02-2025,20-05-2025,2,19-05-2025
+Snack and Beverage,Pudding,27-02-2025,10-03-2025,4,19-03-2025
+Snack and Beverage,Tea,24-02-2025,06-03-2025,1,09-03-2025
+Snack and Beverage,Cookies,24-02-2025,06-03-2025,2,05-03-2025
+Frozen Food,Vegetable,27-02-2025,04-03-2025,1,03-03-2025
+Frozen Food,Ice cream,27-02-2025,09-03-2025,1,08-03-2025
+Frozen Food,Fruits,25-02-2025,30-03-2025,1,29-03-2025
+Condinment and Spices,Salt,25-02-2025,09-03-2025,1,08-03-2025
+Condinment and Spices,Pepper,20-02-2025,20-05-2025,1,19-03-2025
+Condinment and Spices,Cadamom,27-02-2025,10-03-2025,1,09-03-2025
+Condinment and Spices,Garam masala,24-02-2025,06-03-2025,1,05-03-2025
+Condinment and Spices,Chilli,27-02-2025,15-03-2025,1,14-03-2025
+Canened and Preserved food,Beans,27-02-2025,15-03-2025,1,14-03-2025
+Canened and Preserved food,tomatoes,25-02-2025,30-03-2025,1,29-03-2025
+Baked Items,Bread,25-02-2025,09-03-2025,1,08-03-2025
+Baked Items,Cake,20-02-2025,20-05-2025,1,19-03-2025
+Baked Items,Pastry,30-4-2025,10-03-2025,1,09-03-2025
